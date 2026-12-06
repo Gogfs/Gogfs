@@ -5,9 +5,9 @@
 
 ## 💬 About Me:
 
-- 🎓 Future **System Developer**, currently studying at [ETEC da Zona Leste](https://www.etec.sp.gov.br/).  
+- 🎓 **System Developer**, formed at [ETEC da Zona Leste](https://www.etec.sp.gov.br/), now studying Computer Science at [FIAP](https://www.fiap.com.br/).  
 - 📌 From São Paulo, Brasil.
-- 💻 Passionate about programming.
+- 💻 Passionate about technology.
 
 ---
 
@@ -29,8 +29,8 @@
 ## 🎯 What I'm Focusing On:
 - 📘 Learning **Laravel** and **React**, as also improve in **HTML**, **JavaScript** and **PHP**.  
 - 🎨 Upgrade my design skills with **TailwindCSS**.    
-- 📱 Diving deeper into mobile application development using **Kotlin**.  
-- 🌐 Looking for a trainee in the field to gain practical experience.
+- 📱 Diving deeper into mobile application development using **Kotlin**.
+- 📊 Understanding the core concepts of Data Science. 
 
 ---
 
